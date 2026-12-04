@@ -57,12 +57,14 @@ Read the [privacy policy](https://pushary.com/privacy) for retention details.
 
 ## Install
 
-1. In Grok Bot, open **Connect apps**, search for **Pushary** and choose **Add**.
+For a sample workflow, try [reviewing a draft field-service estimate](examples/estimate-review.md). Answer the sample on your phone and see the Bot record the result for that revision.
+
+1. In Grok Bot, open **Connect apps** and look for **Pushary**. While the listing is in review, send a Bot: "Add a custom MCP server called pushary at https://pushary.com/api/mcp/mcp". Choose **Add it** and then **Authorize**. If the listing is available to your account, choose **Add** there.
 2. Sign in with your Pushary account when the browser opens, and allow access.
 3. Ask a Bot: "Use Pushary to ask me 'Did this reach you?' as a yes or no question, with agentName 'Grok Bot - Setup check'. Wait for my answer and tell me what I chose."
 4. Answer on your phone. The Bot should tell you your answer.
 
-If searching **Connect apps** finds no Pushary, add it as a custom MCP server instead. Send a Bot: "Add a custom MCP server called pushary at https://pushary.com/api/mcp/mcp". Choose **Add it**, leave any OAuth Client ID and Secret empty, then **Authorize** and sign in. Attach it to a chat with `@pushary`. A custom server does not bring the rule; the [full guide](https://pushary.com/docs/agents/guides/grok-bot?utm_source=github&utm_medium=oss-adapter&utm_campaign=grok-bot-plugin&utm_content=readme) has instructions to give your Bots.
+For a custom server, leave any OAuth Client ID and Secret empty and attach it to the chat with `@pushary`. The [full guide](https://pushary.com/docs/agents/guides/grok-bot?utm_source=github&utm_medium=oss-adapter&utm_campaign=grok-bot-plugin&utm_content=readme) includes standing instructions to give each Bot.
 
 Full guide: [pushary.com/docs/agents/guides/grok-bot](https://pushary.com/docs/agents/guides/grok-bot?utm_source=github&utm_medium=oss-adapter&utm_campaign=grok-bot-plugin&utm_content=readme).
 
